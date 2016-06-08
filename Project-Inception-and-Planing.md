@@ -15,4 +15,6 @@ The project will entirely be posted in github, [in this site](https://github.com
 
 ##Environment
 <a href="https://www.python.org">
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Python_logo_and_wordmark.svg/260px-Python_logo_and_wordmark.svg.png" width="100px" height="50px" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Python_logo_and_wordmark.svg/260px-Python_logo_and_wordmark.svg.png"  />
+
+width="100px" height="50px"
