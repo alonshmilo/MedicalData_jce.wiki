@@ -6,6 +6,8 @@
 
 * CNN: [DeCAF: A Deep Convolutional Activation Feature for Generic Visual Recognition](https://arxiv.org/pdf/1310.1531v1.pdf)
 
+* [Towards an integration of deep learning and neuroscience](http://arxiv.org/pdf/1606.03813v1.pdf)
+
 
 ###Other materials
 
