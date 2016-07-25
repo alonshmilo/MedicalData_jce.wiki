@@ -11,4 +11,5 @@
 
 ###Other materials
 
+* Convolutional Neural Networks for Visual Recognition - Stanford University: [Course](http://cs231n.stanford.edu/index.html)
 * Digital Image Processing: [3rd edition](http://www.imageprocessingplace.com/downloads_V3/dip3e_downloads/dip3e_sample_book_material/dip3e_chapter_02.pdf)
