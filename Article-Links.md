@@ -1,5 +1,13 @@
 ###Article Links
 
+* [Automated segmentation and recognition of the bone structure in non-contrast torso CT images using implicit anatomical knowledge, 2009](http://www.fjt.info.gifu-u.ac.jp/publication/602.pdf)
+
+* [Estimation of Anatomical Locations using Standard Frame of Reference in Chest CT Scans, 2009](http://www.via.cornell.edu/publications/JLAB09pub.pdf)
+
+* [Automated Model-Based Rib Cage Segmentation and Labeling in CT Images](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.295.3328&rep=rep1&type=pdf)
+
+* [Segmentation of Individual Ribs from Low-dose Chest CT, 2009](http://wonko.via.cornell.edu/publications/JLAR10apub.pdf)
+
 * Dropout: [Dropout: A Simple Way to Prevent Neural Networks from Overfitting](https://www.cs.toronto.edu/~hinton/absps/JMLRdropout.pdf)
 
 * Alexnet: [ImageNet Classification with Deep Convolutional Neural Networks](https://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks.pdf)
