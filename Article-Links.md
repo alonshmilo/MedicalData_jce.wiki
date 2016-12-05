@@ -1,5 +1,7 @@
 ###Article Links
 
+* [Machine Learning - Technical Strategy for AI Engineers, in the era of Deep Learning, by Andrew NG](https://gallery.mailchimp.com/dc3a7ef4d750c0abfc19202a3/files/Machine_Learning_Yearning_V0.5_01.pdf)
+
 * [Automated segmentation and recognition of the bone structure in non-contrast torso CT images using implicit anatomical knowledge, 2009](http://www.fjt.info.gifu-u.ac.jp/publication/602.pdf)
 
 * [Estimation of Anatomical Locations using Standard Frame of Reference in Chest CT Scans, 2009](http://www.via.cornell.edu/publications/JLAB09pub.pdf)
