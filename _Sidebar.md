@@ -1,6 +1,6 @@
 * [[Home]]
 * Iterations:
-    * [[Iteration 1 - MVP - Prototype]]
+    * [[Iteration 1 MVP]]
 
 * Materials:
     * [[Project Inception and Planing]]
