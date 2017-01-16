@@ -16,10 +16,9 @@ Use cases and user stories, as well as infrastructure and required preparations 
 - [TB] (https://huboard.com/alonshmilo/MedicalData_jce/)
 
 ####Version Control
--Github Repository
+- [Github Repository](https://github.com/alonshmilo/MedicalData_jce)
 
 ##Next iteration:
 - [Iteration 1 MVP page](https://github.com/alonshmilo/MedicalData_jce/wiki/Iteration-1-MVP)
 - [Huboard\iteration 1-] (https://huboard.com/alonshmilo/MedicalData_jce/#/?milestone=%5B%22Iteration%201%20-%20MVP%20-%20Prototype%22%5D)
 - [Issues\iteration 1] (https://github.com/alonshmilo/MedicalData_jce/milestone/3)
-
