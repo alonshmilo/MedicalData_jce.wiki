@@ -37,7 +37,7 @@ We will check ourselves by trying code on real images. Code tests program will b
 * Prototype report - 1 points <br>
 Total: 32 points
 
-##MVP
+##MVP - Minimum Viable Product
 This stage gives the main framework of out research. It deals with the 2 main parts of the project: Learning algorithm and numbering bones. It deals with the main way of implementing what we want, and initial code to be shown.
 
 ##Links
