@@ -1,21 +1,24 @@
 ##Iteration goals:
-In this iteration we will give the client the first touch with the future app.
-Here the client can see the screens and some of the functionality of the first features, and the most important. We will be able to press buttons an creating a profile. <br>
+In this iteration we will make most of our research for both sides of the project. The first is numbering the rib's bones, given segmented images. Here we will try to use Matlab. For this feature, there will be article reading, finding ways how to do it. Second, examining networks to learn how rib's bones look like, and finding it in new scans. It might be CNN, using TensorFlow, or other learning algorithms. In this iteration we will decide what algorithm will it be, and how it will be generally implemented. <br>
 Lists of goals:
-* aaa
-* bbb
+* Prototype report - an improvement of the proposal from ZFR.
+* Deciding learning algorithm.
+* Numbering segmented images
 
 ###use cases:
-* a
-* b
+* Numbering segmented images
+* Inputs
 
 You can see the full use-cases list in our [SRS](https://github.com/moria0525/MadeinJLM-students/blob/master/docs/se-srs-madeinJLMstudents-V1.1.pdf) page 3. **change!!!!**
 
 ###Retro prespective - goals and results:
-* All g
+* To be filled in the end of Iteration
 
 ##Roles:
-Team
+Team: Alon and stav
+Generally:
+* Alon - Network work and article reading
+* Stav - Numbering images and article reading
 
 #Issue Management:
 [Issue Board](https://huboard.com/alonshmilo/MedicalData_jce/)
@@ -23,7 +26,7 @@ Team
 [Iteration 1 Issues](https://github.com/alonshmilo/MedicalData_jce/milestone/3)
 
 ##Tests:
-We will check ourselves by trying.  
+We will check ourselves by trying code on real images. Code tests program will be written during Iteration.  
 
 ##Points Summary:
 * aaa - 5 points
@@ -31,22 +34,19 @@ We will check ourselves by trying.
 Total: 9999 points
 
 ##MVP
-As you can see in the
+This stage gives the main framework of out research. It deals with the 2 main parts of the project: Learning algorithm and numbering bones. It deals with the main way of implementing what we want, and initial code to be shown.
 
 ##Links
 - [Working Document](https://docs.google.com/document/d/1gp1A-GMhh15JZcJ3k8vmF32i1HiYsyV6wssyx4OdHkY/edit)
 
 ##Iteration Summary:
-- As a summary.
+- As a summary: To be filled in the end of Iteration.
 
 ###To improve:
-- We just
-
-###Finished until now:
-- Until 
+* To be filled in the end of Iteration
 
 ###To sum it up:
-- Team works very well together, has a whatsapp group, where all the members are always being connected and updated
+* To be filled in the end of Iteration
 
 ##Next Iteration:
 [[Iteration 2 BPA]]
