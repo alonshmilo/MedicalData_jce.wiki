@@ -9,8 +9,6 @@ Lists of goals:
 * Numbering segmented images
 * Inputs
 
-You can see the full use-cases list in our [SRS](https://github.com/moria0525/MadeinJLM-students/blob/master/docs/se-srs-madeinJLMstudents-V1.1.pdf) page 3. **change!!!!**
-
 ###Retro prespective - goals and results:
 * To be filled in the end of Iteration
 
@@ -29,9 +27,15 @@ Generally:
 We will check ourselves by trying code on real images. Code tests program will be written during Iteration.  
 
 ##Points Summary:
-* aaa - 5 points
-* bbb - 5 points <br>
-Total: 9999 points
+* Prototype code - 8 points
+* Prototype refactoring - 8 points
+* Learning algorithm - 5 points
+* Code tests - 5 points
+* Prototype video - 2 points
+* Article reading - Prototype stage - 2 points
+* Prototype update meeting - 1 points
+* Prototype report - 1 points <br>
+Total: 32 points
 
 ##MVP
 This stage gives the main framework of out research. It deals with the 2 main parts of the project: Learning algorithm and numbering bones. It deals with the main way of implementing what we want, and initial code to be shown.
@@ -50,4 +54,4 @@ This stage gives the main framework of out research. It deals with the 2 main pa
 * To be filled in the end of Iteration
 
 ##Next Iteration:
-[[Iteration 2 BPA]]
+[[Iteration 2]]
