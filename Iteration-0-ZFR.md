@@ -1,9 +1,13 @@
 ##Iteration goals:
 
-This document describes how to develop which is required to continue the project.
+This document describes the develop and research process which is required to continue the project.
 Zero Feature Release - Focuses on the administrative organization and infrastructure without product supply.
 iteration 0 - ZFR contain:
-- List 
+- List of issues for all iterations
+- List of use cases needed for the final result, if needed.
+- Looking for academic articles regarding our subject and what we want to show in our project.
+- Taking care of tools and softwares in our computers that will fit our work during the project.
+- Writing project proposal - academic research proposal - this is the main product from this iteration. There is a template in project's site to be filled and submitted in site by deadline.
 
 ####Product Backlog
 Table of Properties associated with, would be preferred and appreciated
