@@ -38,6 +38,7 @@ This stage gives the main framework of out research. It deals with the 2 main pa
 
 ##Links
 - [Working Document](https://docs.google.com/document/d/1gp1A-GMhh15JZcJ3k8vmF32i1HiYsyV6wssyx4OdHkY/edit)
+- [Research Blog](http://alonshmilo.wixsite.com/jce-finalproject)
 
 ##Iteration Summary:
 - As a summary: To be filled in the end of Iteration.
