@@ -8,3 +8,4 @@
     * [[Article Links]]     
 
 * Other:
+    * [Research Blog](http://alonshmilo.wixsite.com/jce-finalproject)
