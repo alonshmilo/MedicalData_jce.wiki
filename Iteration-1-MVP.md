@@ -13,7 +13,7 @@ Lists of goals:
 * To be filled in the end of Iteration
 
 ##Roles:
-Team: Alon and stav
+Team: Alon and stav <br>
 Generally:
 * Alon - Network work, DeepMedic and article reading
 * Stav - Numbering images matrix, Casacded-FCN, and article reading
