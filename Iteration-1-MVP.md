@@ -27,6 +27,8 @@ Generally:
 We will check ourselves by trying code on real images. Code tests program will be written during Iteration.  
 
 ##Points Summary:
+* DeepMedic - 8 points
+* Cascaded-FCN - 8 points
 * Prototype code - 8 points
 * Prototype refactoring - 8 points
 * Learning algorithm - 5 points
@@ -35,7 +37,7 @@ We will check ourselves by trying code on real images. Code tests program will b
 * Article reading - Prototype stage - 2 points
 * Prototype update meeting - 1 points
 * Prototype report - 1 points <br>
-Total: 32 points
+Total: 48 points
 
 ##MVP - Minimum Viable Product
 This stage gives the main framework of out research. It deals with the 2 main parts of the project: Learning algorithm and numbering bones. It deals with the main way of implementing what we want, and initial code to be shown.
