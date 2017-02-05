@@ -6,7 +6,7 @@ Lists of goals:
 * Numbering segmented images
 
 ###use cases:
-* Numbering segmented images
+* Numbering segmented images in matrix
 * Inputs
 
 ###Retro prespective - goals and results:
@@ -15,8 +15,8 @@ Lists of goals:
 ##Roles:
 Team: Alon and stav
 Generally:
-* Alon - Network work and article reading
-* Stav - Numbering images and article reading
+* Alon - Network work, DeepMedic and article reading
+* Stav - Numbering images matrix, Casacded-FCN, and article reading
 
 #Issue Management:
 [Issue Board](https://huboard.com/alonshmilo/MedicalData_jce/)
