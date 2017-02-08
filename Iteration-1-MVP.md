@@ -29,6 +29,7 @@ We will check ourselves by trying code on real images. Code tests program will b
 ##Points Summary:
 * DeepMedic - 8 points
 * Cascaded-FCN - 8 points
+* Faster-RNNLM - 5 points
 * Prototype code - 8 points
 * Prototype refactoring - 8 points
 * Learning algorithm - 5 points
@@ -37,7 +38,7 @@ We will check ourselves by trying code on real images. Code tests program will b
 * Article reading - Prototype stage - 2 points
 * Prototype update meeting - 1 points
 * Prototype report - 1 points <br>
-Total: 48 points
+Total: 53 points
 
 ##MVP - Minimum Viable Product
 This stage gives the main framework of out research. It deals with the main framework of the project: Learning algorithm and Networks. It deals with the main way of implementing what we want, and initial code to be shown.
