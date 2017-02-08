@@ -3,10 +3,10 @@ In this iteration we will make most of our research for both sides of the projec
 Lists of goals:
 * Prototype report - an improvement of the proposal from ZFR.
 * Deciding learning algorithm.
-* Numbering segmented images
+* Reviewing different networks.
 
 ###use cases:
-* Numbering segmented images in matrix
+* Networks
 * Inputs
 
 ###Retro prespective - goals and results:
@@ -40,7 +40,7 @@ We will check ourselves by trying code on real images. Code tests program will b
 Total: 48 points
 
 ##MVP - Minimum Viable Product
-This stage gives the main framework of out research. It deals with the 2 main parts of the project: Learning algorithm and numbering bones. It deals with the main way of implementing what we want, and initial code to be shown.
+This stage gives the main framework of out research. It deals with the main framework of the project: Learning algorithm and Networks. It deals with the main way of implementing what we want, and initial code to be shown.
 
 ##Links
 - [Working Document](https://docs.google.com/document/d/1gp1A-GMhh15JZcJ3k8vmF32i1HiYsyV6wssyx4OdHkY/edit)
