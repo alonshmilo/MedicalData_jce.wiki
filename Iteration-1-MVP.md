@@ -10,7 +10,10 @@ Lists of goals:
 * Inputs
 
 ###Retro prespective - goals and results:
-* To be filled in the end of Iteration
+* We wanted to move forward on networks and we got to know 3 kinds of them.
+* We tried to make manipulations on images, and we got some toolkits for it.
+* We wanted to know more about image processing. Hopefully we will learn more later.
+* Project proposal document was upgraded to Prototype Report. To be submitted on project's site and on repo.
 
 ##Roles:
 Team: Alon and stav <br>
@@ -24,7 +27,7 @@ Generally:
 [Iteration 1 Issues](https://github.com/alonshmilo/MedicalData_jce/milestone/3)
 
 ##Tests:
-We will check ourselves by trying code on real images. Code tests program will be written during Iteration.  
+We will check ourselves by trying code on real images.  
 
 ##Points Summary:
 * DeepMedic - 8 points
@@ -41,7 +44,7 @@ We will check ourselves by trying code on real images. Code tests program will b
 Total: 53 points
 
 ##MVP - Minimum Viable Product
-This stage gives the main framework of out research. It deals with the main framework of the project: Learning algorithm and Networks. It deals with the main way of implementing what we want, and initial code to be shown.
+This stage gives the main framework of out research. It deals with the main framework of the project: Learning algorithm and Networks. It deals with the main way of implementing what we want, and initial code to be shown. This means showing DeepMedic with our training sets and our data to be checked.
 
 ##Important Links
 - [Working Document](https://docs.google.com/document/d/1gp1A-GMhh15JZcJ3k8vmF32i1HiYsyV6wssyx4OdHkY/edit) - All information gathered through this iteration.
@@ -49,13 +52,17 @@ This stage gives the main framework of out research. It deals with the main fram
 - [Research Blog](http://alonshmilo.wixsite.com/jce-finalproject)
 
 ##Iteration Summary:
-- As a summary: To be filled in the end of Iteration.
+- As a summary, We have worked a lot on this iteration. Since it's the first one, and the project still exists as an idea, and we had to read a lot and to find good information about what we want to do. In the end we were guided by our academic advisor what to read and what to use. Plus, we made one appointment with our academic advisor through Skype, and it was ok.
 
 ###To improve:
-* To be filled in the end of Iteration
+* We have worked a lot together, even when there were things we could do without meeting each other. So next time we will make appointments and work on relevant things only.
+* Try to focus on what we need to do, and to point to academic advisor problems on time without waiting.
 
 ###To sum it up:
-* To be filled in the end of Iteration
+* The project is on it's first steps, and we are pretty happy with what we see.
+* The subject is very interesting.
+* Academic advisor is helpful.
+* Going forward and higher!
 
 ##Next Iteration:
 [[Iteration 2]]
