@@ -28,7 +28,10 @@ Generally:
 [Iteration 1 Issues](https://github.com/alonshmilo/MedicalData_jce/milestone/3)
 
 ##Tests:
-We will check ourselves by trying code on real images.  
+So far we checked ourselves in 2 ways:
+* Compiling the code with the tests given by DeepMedic
+* Checking wanted results for our images
+Everything went well so far.
 
 ##Points Summary:
 * DeepMedic - 8 points
