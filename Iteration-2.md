@@ -32,7 +32,11 @@ We will check ourselves by trying code on real images.
 * two - 100000 points <br>
 Total: 100000 points
 
-##AAA - A   A     A
+##Tests:
+* a
+* b
+
+##AAA - A   A     A (Iteration name) 
 This stage gives 
 
 ##Important Links
