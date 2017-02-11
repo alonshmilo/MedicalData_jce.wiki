@@ -1,5 +1,6 @@
 ##Iteration goals:
 In this iteration we will make most of our research for both sides of the project. The first is numbering the rib's bones, given segmented images. Here we will try to use Matlab. For this feature, there will be article reading, finding ways how to do it. Second, examining networks to learn how rib's bones look like, and finding it in new scans. It might be CNN, using TensorFlow, or other learning algorithms. In this iteration we will decide what algorithm will it be, and how it will be generally implemented. **Please review the important links found downstairs and see all the work we've done.** <br>
+
 Lists of goals:
 * Prototype report - an improvement of the proposal from ZFR.
 * Deciding learning algorithm.
