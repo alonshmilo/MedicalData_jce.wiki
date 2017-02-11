@@ -52,11 +52,12 @@ This stage gives the main framework of out research. It deals with the main fram
 - [Research Blog](http://alonshmilo.wixsite.com/jce-finalproject)
 
 ##Iteration Summary:
-- As a summary, We have worked a lot on this iteration. Since it's the first one, and the project still exists as an idea, and we had to read a lot and to find good information about what we want to do. In the end we were guided by our academic advisor what to read and what to use. Plus, we made one appointment with our academic advisor through Skype, and it was ok.
+- As a summary, We have worked a lot on this iteration. Since it's the first one, and the project still exists as an idea, and we had to read a lot and to find good information about what we want to do. In the end we were guided by our academic advisor what to read and what to use. Plus, we made one appointment with our academic advisor through Skype, and it was ok. We are making tests for our deep medic code, If image is being loaded correctly, if images are saved correctly. In the future we will make more tests as needed.
 
 ###To improve:
 * We have worked a lot together, even when there were things we could do without meeting each other. So next time we will make appointments and work on relevant things only.
 * Try to focus on what we need to do, and to point to academic advisor problems on time without waiting.
+* When we get a mission, we have to know all the background information.
 
 ###To sum it up:
 * The project is on it's first steps, and we are pretty happy with what we see.
