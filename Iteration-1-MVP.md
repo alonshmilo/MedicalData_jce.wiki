@@ -29,8 +29,8 @@ Generally:
 
 ##Tests:
 So far we checked ourselves in 2 ways:
-* Compiling the code with the tests given by DeepMedic
-* Checking wanted results for our images
+* Compiling the code with the tests given by DeepMedic.
+* Checking wanted results for our images. <br>
 Everything went well so far.
 
 ##Points Summary:
