@@ -25,16 +25,13 @@ Generally:
 [Iteration 1 Issues](https://github.com/alonshmilo/MedicalData_jce/milestone/4)
 
 ##Tests:
-We will check ourselves by trying code on real images.  
+* We will check ourselves by trying code on real images.  
+* Checks for Cascaded and rnnlm
 
 ##Points Summary:
 * one - 10000 points
 * two - 100000 points <br>
 Total: 100000 points
-
-##Tests:
-* a
-* b
 
 ##AAA - A   A     A (Iteration name) 
 This stage gives 
