@@ -57,6 +57,7 @@ This stage gives the main framework of out research. It deals with the main fram
 
 ##Iteration Summary:
 - As a summary, We have worked a lot on this iteration. Since it's the first one, and the project still exists as an idea, and we had to read a lot and to find good information about what we want to do. In the end we were guided by our academic advisor what to read and what to use. Plus, we made one appointment with our academic advisor through Skype, and it was ok. We are making tests for our deep medic code, If image is being loaded correctly, if images are saved correctly. In the future we will make more tests as needed.
+- [Presentation video](https://youtu.be/Zr0yy6b0b8M)
 
 ###To improve:
 * We have worked a lot together, even when there were things we could do without meeting each other. So next time we will make appointments and work on relevant things only.
