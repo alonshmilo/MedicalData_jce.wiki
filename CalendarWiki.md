@@ -1,6 +1,24 @@
 ## January 2017
 
+Progress.1 - 4 January 2017 - Python coding with nibable for images processing. MATLAB review for image processing. Loading, saving, cutting, derivative.
 
+Log.1 - 15 January 2017 - Update meeting with academic advisor at JCE. Guidance about articles reading, reviewing articles read until now, new points of view for the future. DeepMedic given by advisor - only needs to work. Another meeting set up for later this month.
+
+Progress.3 - 17 January 2017 - Python coding for processing images and article reading about segmentations.
+
+Progress.4 - 18 January 2017 - Python coding for processing images and article reading about segmentations.
+
+Progress.5 - 19 January 2017 - Python coding for processing images and article reading about segmentations.
+
+Progress.6 - 22 January 2017 - MATLAB work on images and matrices. Gaussian, derivative, cuts, saving etc. Ideas for algorithms for labeling segmented images.
+
+Log.2 - 23 January 2017 - Reviewing iteration's issues.
+
+Progress.7 - 25 January 2017 - MATLAB work on images. DeepMedic work on 1st mac, with errors.
+
+Log.3 - 29 January 2017 - Meeting with academic advisor at JCE. All work was shown. Another reading is needed, concentrate more on DeepMedic. Not showing work on images processing - showing DeepMedic and 2 more projects that will be joint together.
+
+Progress.8 - 30 January 2017 - Work on DeepMedic - installing on mac, fixing errors.
 
 ## December 2016
 
