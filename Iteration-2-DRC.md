@@ -33,11 +33,12 @@ Generally:
 * Faster-RNNLM code for classifier - 13 points
 * Cascaded-FCN code - CRF method - 13 points
 * DeepMedic code - 13 points
+* Yolo classifier - 13 points
 * Expanding examination - 5 points
 * Code Tests - 3 points
 * Code review - 3 points
 * Report - 2 points <br>
-Total: 52 points
+Total: 65 points
 
 ## DRC - Deepmedic, RCF and Classifier 
 This stage deals with those 3 main subjects that will construct our project. Those issues will be reviewed deeply. Every element that we will need to take to our project will be taken and implemented. This Iteration is not suppose to end fully, there might be work left for next iteration from these three issues - and it's ok, because the end of the iteration is only a progress report, so that supervisors will know that the project is not stuck. And it's a chance for us to improve.
