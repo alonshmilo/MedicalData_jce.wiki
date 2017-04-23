@@ -17,8 +17,8 @@ Lists of goals:
 ## Roles:
 Team: Alon and stav <br>
 Generally:
-* Alon - DeepMedic and RNNLM
-* Stav - RCF
+* Alon - Classifier
+* Stav - DeepMedic
 
 # Issue Management:
 [Issue Board](https://huboard.com/alonshmilo/MedicalData_jce/)
