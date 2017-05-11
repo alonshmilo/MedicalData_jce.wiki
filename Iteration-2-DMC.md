@@ -4,8 +4,7 @@ In this iteration we will make a progress in the project. After making DeepMedic
 
 Lists of goals:
 * Improve DeepMedic run.
-* RCF method learning.
-* Classifier from RNNLM.
+* Classifying by yolo
 
 ### use cases:
 * Learning.
@@ -39,21 +38,27 @@ Generally:
 * Report - 2 points <br>
 Total: 60 points
 
-## DRC - Deepmedic, RCF and Classifier 
-This stage deals with those 3 main subjects that will construct our project. Those issues will be reviewed deeply. Every element that we will need to take to our project will be taken and implemented. This Iteration is not suppose to end fully, there might be work left for next iteration from these three issues - and it's ok, because the end of the iteration is only a progress report, so that supervisors will know that the project is not stuck. And it's a chance for us to improve.
+## DMC - DeepMedicand Classifier 
+This stage deals with those 2 main subjects that will construct our project. Those issues will be reviewed deeply. Every element that we will need to take to our project will be taken and implemented as an initial state, towards 85% finish of the project. On the one hand - we want to modify DeepMedic into our needs deeply, and making the classifier work.
 
 ## Important Links
 - [Working Document](https://docs.google.com/document/d/11hXL1iVPGGvUGYYqk9H3qVAh7NquUWhSGH3jok3Fx9M/edit?usp=sharing) - All information gathered through this iteration.
 - [Research Blog](http://alonshmilo.wixsite.com/jce-finalproject)
 
 ## Iteration Summary:
-- As a summary, will be filled in the end of iteration
+- As a summary, we have started to work on real data in DeepMedic. It now works on real ab scans, showing segmentations on the ribs. 
+- Yolo is almost transformed to our data, but it need better training - it takes time. The coordinates files were converted by python code to darknet's format. Now the training process should run.
 
 ### To improve:
-* Will be filled in the end of iteration
+* We have to concentrate on the important things and start closing big and small issues towards the finish.
+* Working in the right order, with proper filing and documenting in dropbox, git and personal disks.
+* Working together and alone. 
+*Synthetic data came, and it made it much easier. If it got to us sooner, we were was ahead.
 
 ### To sum it up:
-* Will be filled in the end of iteration
+* Now entering the final stage of the project - until June 19 2017, all should be perfect.
+* It means that we have to get on the high way and continue work hard.
+* The small details *is* important. Maybe we have to start with big things, but we have to pay attention to the small details, because money-time is here, and there will not be another time.
 
 ## Next Iteration:
 [[Iteration 3]]
