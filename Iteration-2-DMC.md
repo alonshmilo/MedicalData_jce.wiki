@@ -61,4 +61,4 @@ This stage deals with those 2 main subjects that will construct our project. Tho
 * The small details *is* important. Maybe we have to start with big things, but we have to pay attention to the small details, because money-time is here, and there will not be another time.
 
 ## Next Iteration:
-[[Iteration 3 LCF]]
+[[Iteration 3 LCP]]
