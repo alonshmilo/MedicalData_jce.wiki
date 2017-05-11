@@ -25,7 +25,7 @@ Generally:
 # Issue Management:
 [Issue Board](https://huboard.com/alonshmilo/MedicalData_jce/)
 
-[Iteration 1 Issues](https://github.com/alonshmilo/MedicalData_jce/milestone/5)
+[Iteration 3 Issues](https://github.com/alonshmilo/MedicalData_jce/milestone/5)
 
 ## Tests:
 * According to tests plan as shown on report - functional and non-functional tests, being documented.  
