@@ -33,9 +33,16 @@ Generally:
 * Evaluate Segmentation
 
 ## Points Summary:
-* Faster-RNNLM code for classifier - 13 points
-* Cascaded <br>
-Total: 60 points
+* Yolo - data modification - 13 points
+* DeepMedic - accuracy - 13 points <br>
+* Final video - 5 points <br>
+* Project book - 8 points <br>
+* Expanding examinations - 5 points <br>
+* Code tests - 5 points
+* Exam preparations - 8 points <br>
+* Code factoring - 5 points <br>
+
+Total: 62 points
 
 ## LCF - Learning, Classifying and Presentation 
 This stage actually finishes the learning and classifying stage. Plus, it deals with the presentation on June 19 2017.
