@@ -1,0 +1,5 @@
+## Iteration goals:
+
+### DeepMedic
+
+### Yolo
