@@ -18,7 +18,7 @@ This should be found at:
 Please make sure that the process finishes normally, the model and the logs created.
 If everything looks fine, briefly rejoice and continue...
 
-To train the model with the command (replace DATE+TIME):
+**To train the model with the command (replace DATE+TIME):**
 
      ./deepMedicRun -train ribDeepMedic/configFiles/tinyCnn/train/trainConfigWithValidation.cfg \
      -model ribDeepMedic/output/cnnModels/tinyCnn.initial.DATE+TIME.save
@@ -28,6 +28,15 @@ After each epoch the trained model is saved at ribDeepMedic/output/cnnModels/tra
 The logs for the sessions should be found in ribDeepMedic/output/logs/trainSessionWithValidTinyCnn.txt.
 Finally, after each epoch, the model performs segmentation of the validation images and the segmentation results (.nii files) should appear in ribDeepMedic/output/predictions/trainSessionWithValidTinyCnn/predictions/.
 If the training finishes normally (should take 5 mins) and you can see the mentioned files in the corresponding folders, beautiful.
+
+**To test with the trained model (replace DATE+TIME):**
+
+     ./deepMedicRun -test ribDeepMedic/configFiles/tinyCnn/test/testConfig.cfg \
+     -model ribDeepMedic/output/cnnModels/trainSessionWithValidTinyCnn/ 
+     tinyCnn.trainSessionWithValidTinyCnn.final.DATE+TIME.save
+
+This should perform segmentation of the testing images and the results should appear in ribDeepMedic/output/predictions/testSessionTinyCnn/ in the output folder.
+If the testing process finishes normally and all output files seem to be there, everything seems to be working! On the CPU...
 
                  [-h] [-newModel MODEL_CONF] [-train TRAINING_CONF]
                  [-test TESTING_CONF] [-model SAVED_MODEL] [-dev DEVICE]
