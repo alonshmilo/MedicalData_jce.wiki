@@ -7,7 +7,7 @@ We also provide the full configuration of the DeepMedic model in the folder ribD
 
 **TO create a model** :
 
-                 ./deepMedicRun -newModel ./examples/configFiles/tinyCnn/model/modelConfig.cfg
+     ./deepMedicRun -newModel ./examples/configFiles/tinyCnn/model/modelConfig.cfg
 This command parses the given configuration file, creates a CNN model with the specified architecture, initializes and saves it.
 The folder ./ribDeepMedic/output/ should have been created by the process, where all output is saved.
 When the process finishes (roughly after a couple of minutes) a new and untrained model should be saved at 
