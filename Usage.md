@@ -1,5 +1,23 @@
 ### DeepMedic
 
+In the ribDeepMedic/configFiles folder we provide two sets of configuration files.
+Firstly, the configuration of a very small network is given in ribDeepMedic/configFiles/tinyCnn/.
+This network can be trained within minutes on a CPU. 
+We also provide the full configuration of the DeepMedic model in the folder ribDeepMedic/configFiles/deepMedic/.
+
+**TO create a model** :
+
+                 ./deepMedicRun -newModel ./examples/configFiles/tinyCnn/model/modelConfig.cfg
+This command parses the given configuration file, creates a CNN model with the specified architecture, initializes and saves it.
+The folder ./ribDeepMedic/output/ should have been created by the process, where all output is saved.
+When the process finishes (roughly after a couple of minutes) a new and untrained model should be saved at 
+                 ./ribDeepMedic/output/cnnModels/tinyCnn.initial.DATE+TIME.save.
+All output of the process is logged for later reference.
+This should be found at:
+                 ribDeepMedic/output/logs/tinyCnn.txt.
+Please make sure that the process finishes normally, the model and the logs created.
+If everything looks fine, briefly rejoice and continue...
+
                  [-h] [-newModel MODEL_CONF] [-train TRAINING_CONF]
                  [-test TESTING_CONF] [-model SAVED_MODEL] [-dev DEVICE]
                  [-pretrained PRETRAINED_MODEL]
