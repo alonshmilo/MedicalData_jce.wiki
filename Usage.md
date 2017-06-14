@@ -18,6 +18,17 @@ This should be found at:
 Please make sure that the process finishes normally, the model and the logs created.
 If everything looks fine, briefly rejoice and continue...
 
+To train the model with the command (replace DATE+TIME):
+
+     ./deepMedicRun -train ribDeepMedic/configFiles/tinyCnn/train/trainConfigWithValidation.cfg \
+     -model ribDeepMedic/output/cnnModels/tinyCnn.initial.DATE+TIME.save
+
+The model should be loaded and training for two epochs should be performed (in tinyCnn).
+After each epoch the trained model is saved at ribDeepMedic/output/cnnModels/trainSessionWithValidTinyCnn.
+The logs for the sessions should be found in ribDeepMedic/output/logs/trainSessionWithValidTinyCnn.txt.
+Finally, after each epoch, the model performs segmentation of the validation images and the segmentation results (.nii files) should appear in ribDeepMedic/output/predictions/trainSessionWithValidTinyCnn/predictions/.
+If the training finishes normally (should take 5 mins) and you can see the mentioned files in the corresponding folders, beautiful.
+
                  [-h] [-newModel MODEL_CONF] [-train TRAINING_CONF]
                  [-test TESTING_CONF] [-model SAVED_MODEL] [-dev DEVICE]
                  [-pretrained PRETRAINED_MODEL]
