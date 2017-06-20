@@ -38,6 +38,10 @@ If the training finishes normally (should take 5 mins) and you can see the menti
 This should perform segmentation of the testing images and the results should appear in ribDeepMedic/output/predictions/testSessionTinyCnn/ in the output folder.
 If the testing process finishes normally and all output files seem to be there, everything seems to be working! On the CPU...
 
+Small networks can be run on the cpu.
+But 3D CNNs of considerable size require processing on the GPU.
+For this, an installation of Nvidia’s CUDA is needed.
+
                  [-h] [-newModel MODEL_CONF] [-train TRAINING_CONF]
                  [-test TESTING_CONF] [-model SAVED_MODEL] [-dev DEVICE]
                  [-pretrained PRETRAINED_MODEL]
