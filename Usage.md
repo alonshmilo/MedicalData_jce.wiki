@@ -41,6 +41,7 @@ If the testing process finishes normally and all output files seem to be there, 
 Small networks can be run on the cpu.
 But 3D CNNs of considerable size require processing on the GPU.
 For this, an installation of Nvidia’s CUDA is needed.
+Make sure to acquire a version compatible with your GPU drivers.
 
                  [-h] [-newModel MODEL_CONF] [-train TRAINING_CONF]
                  [-test TESTING_CONF] [-model SAVED_MODEL] [-dev DEVICE]
