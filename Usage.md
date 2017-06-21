@@ -43,6 +43,8 @@ But 3D CNNs of considerable size require processing on the GPU.
 For this, an installation of Nvidia’s CUDA is needed.
 Make sure to acquire a version compatible with your GPU drivers.
 
+**Note:** The config files are parsed as python scripts, thus follow python syntax. Any commented-out configuration variables are internally given default values.
+
                  [-h] [-newModel MODEL_CONF] [-train TRAINING_CONF]
                  [-test TESTING_CONF] [-model SAVED_MODEL] [-dev DEVICE]
                  [-pretrained PRETRAINED_MODEL]
