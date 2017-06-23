@@ -52,13 +52,15 @@ This stage actually finishes the learning and classifying stage. Plus, it deals 
 - [Research Blog](http://alonshmilo.wixsite.com/jce-finalproject)
 
 ## Iteration Summary:
-- As a summary, 
+- As a summary, We almost done, and it is almost perfect for us. We want to make deep medic more accurate, and try to label yolo better. This is up to Iteration 4.
 
 ### To improve:
-* We 
+* Deepmedic more accurate.
+* Yolo's labeling
 
 ### To sum it up:
-* Now entering 
+* Now start the learning for the exam.
+* Making more small improvements.
 
 ## Next Iteration:
 [[Iteration 4]]
