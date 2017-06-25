@@ -32,15 +32,15 @@ Generally:
 * Evaluate Segmentation
 
 ## Points Summary:
-* Code factoring - 13 points
+* Code factoring - 5 points
 * Presentation - 13 points <br>
-* Exam preparations - 13 points <br>
-* Poster - 5 points <br>
-* Documentation update - 5 points <br>
-* Final report - updates - 5 points <br>
-* Last finishes - 5 points <br>
+* Exam preparations - 8 points <br>
+* Poster - 2 points <br>
+* Documentation update - 3 points <br>
+* Final report - updates - 3 points <br>
+* Last finishes - 1 points <br>
 
-Total: 59 points
+Total: 35 points
 
 ## FPS - Finish Project Stage 
 This stage is the last one, and by it's end, in the middle of July, we will present our poster. By then, we will present and be asked about the project of 29 June, and try to improve our results.
