@@ -65,4 +65,4 @@ This stage actually finishes the learning and classifying stage. Plus, it deals 
 * Making more small improvements.
 
 ## Next Iteration:
-[[Iteration 4 - FPS]]
+[[Iteration 4 FPS]]
