@@ -14,7 +14,9 @@ Lists of goals:
 * Classifying.
 
 ### Retro prospective - goals and results:
-* To be written in the end of iteration
+* We have achieved most of our goals.
+* We got nice results in deep medic - segmentations of the ribs, and even more bones.
+* From yolo - the system detected all the bones we wanted, but labeling is not good - "person".
 
 ## Roles:
 Team: Alon and stav <br>
@@ -63,4 +65,4 @@ This stage actually finishes the learning and classifying stage. Plus, it deals 
 * Making more small improvements.
 
 ## Next Iteration:
-[[Iteration 4]]
+[[Iteration 4 - FPS]]
