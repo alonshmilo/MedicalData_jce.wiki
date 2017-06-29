@@ -43,8 +43,9 @@ Generally:
 * Code tests - 5 points
 * Exam preparations - 8 points <br>
 * Code factoring - 5 points <br>
+* Yolo experiments - 2 points <br>
 
-Total: 62 points
+Total: 64 points
 
 ## LCF - Learning, Classifying and Presentation 
 This stage actually finishes the learning and classifying stage. Plus, it deals with the presentation on June 19 2017.
