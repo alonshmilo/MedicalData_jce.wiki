@@ -1,6 +1,6 @@
 ### DeepMedic
 
-To get to the full code, follow [this](https://github.com/alonshmilo/MedicalData_jce/tree/master/final/DeepMedic)
+To get to the full code, follow [this](https://github.com/alonshmilo/MedicalData_jce/tree/master/final/DeepMedic) <br>
 In the ribDeepMedic/configFiles folder we provide two sets of configuration files.
 Firstly, the configuration of a very small network is given in ribDeepMedic/configFiles/tinyCnn/.
 This network can be trained within minutes on a CPU. 
@@ -94,7 +94,7 @@ Make sure to acquire a version compatible with your GPU drivers.
  trained model (Doc., Sec. 3.2)
 
 ### Yolo
-To get to the full code, follow [this](https://github.com/alonshmilo/MedicalData_jce/tree/master/final/Yolo)
+To get to the full code, follow [this](https://github.com/alonshmilo/MedicalData_jce/tree/master/final/Yolo) <br>
 In order to use Yolo of Darkenet for our project:
 - Clone this folder
 - Press "make" on ternminal
