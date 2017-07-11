@@ -49,10 +49,13 @@ This stage is the last one, and by it's end, in the middle of July, we will pres
 - [Research Blog](http://alonshmilo.wixsite.com/jce-finalproject)
 
 ## Iteration Summary:
-- As a summary.
+- As a summary, We got on our project 91(!). 
+- Presentation went pretty well.
+- All documents were updated.
+- Everything is submitted.
 
 ### To improve:
-* d
+* The grade..? ;-)
 
 ### To sum it up:
-* Now 
+* Now it's time to look forward to next projects...
