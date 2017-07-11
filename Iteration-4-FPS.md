@@ -13,7 +13,8 @@ Lists of goals:
 * Poster
 
 ### Retro prospective - goals and results:
-* To be written in the end of iteration
+* There are several comments from the exam that we will take into consideration, and to the future.
+* We would like to thank our academic advisor for everything!
 
 ## Roles:
 Team: Alon and stav <br>
